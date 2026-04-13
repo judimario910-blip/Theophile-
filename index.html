@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .section{
+            width: auto;
+            margin-left: auto;
+            margin-top: 0%;
+        }
+
+        .menu{
+            background-color: grey;
+            width: auto;
+            padding: 20px;
+            margin-left: 21%;
+            text-align: center;
+            margin-top: 0%;
+            cursor: pointer;
+            border-radius: 20px;
+            animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                100% {background-color: gray;}
+                }
+        .menu :hover{
+                    transform: scale(1.03);
+                    z-index: 1;
+        }
+        .navbar{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            font-size: 30px;
+        }
+        .main {
+                float: left;
+                width: 20%;
+                text-align: center;
+                position: fixed;
+                }
+                .main :hover{
+                    transform: scale(1.03);
+                    z-index: 1;
+                    opacity: 1.0;
+                    background-color: rgb(82, 79, 79);
+                    color: black;
+                }
+                .main a {
+                background-color: grey;
+                padding: auto;
+                margin-top: 2%;
+                display: block;
+                width: auto;
+                color: black;
+                font-size: large;
+                font-weight: bold;
+                border-radius: 20px;
+                text-decoration-line: none;
+                animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                100% {background-color: gray;}
+                
+                }
+                .main a :hover{
+                    transform: scale(1.03);
+                    z-index: 1;
+
+                }
+                .lesona {
+                    cursor: pointer;
+                }
+                .lesona1{
+                    background-color: #e5e5e5;
+                    border-radius: 10px;
+                    padding: auto;
+                    margin: 2%;
+                }
+                .lesona1 :hover{
+                    transform: scale(1.03);
+                    z-index: 1;
+                }
+                .Lesona1{
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+                h2 {
+                    text-decoration-line: overline;
+                    text-decoration-color: red;
+                    text-transform: uppercase;
+                    text-align: center;
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    }
+                p {
+                    text-indent: 50px;
+                    text-align: justify;
+                    letter-spacing: px;
+                    margin: 10px;
+                    text-transform: lowercase;
+                    font-family: cursive;
+                    }
+                h4{ 
+                    text-decoration-color: black;
+                    text-transform: uppercase;
+                    color: rgb(2, 50, 122);
+                    margin: 10px;
+                    margin-bottom: 0%;
+                    
+                    font-family: cursive;
+                    
+                }
+                nav{
+                    margin-left: 20%;
+                    margin-top: 2%;
+                    margin-right: 0%;
+                    margin-bottom: auto;
+
+                }
+                .content{
+                    text-align: center;
+                    cursor: cell;
+                    background-color: whitesmoke;
+                    margin-left: 2%;
+                    width: auto;
+                    padding: 2%;                   
+                    text-align: center;
+                    position: sticky;
+                    margin-top: 0%;
+                    border-radius: 20px;
+                }
+                .content :hover{
+                    transform: scale(1.05);
+                    z-index: 1;
+                }
+                img{
+                    width: 100%;
+                    border-radius: 20px;
+                    opacity: 1.0;
+                    object-fit: cover;
+                }
+                img:hover{
+                    opacity: 0.8;
+                }
+                .theo{
+                    background-color: white;
+                    border-radius: 20px;
+                    margin:2%;
+                    padding: 2%;
+                    opacity: 1.0;
+                    background-image: url(.jpg);
+                    color: black;
+                }
+                .theo:hover{
+                    opacity: 1.0;
+                }
+                span{
+                    background-color: whitesmoke;
+                    padding: 2%;
+                    margin: 2%;
+                    border-radius: 20px;
+                }
+                h5{
+                    margin: 0;
+                    font-size: large;
+                    background-image: url(4.jpg);
+                    background-size: cover;
+                    background-clip: text;
+                    color: transparent;
+                    font-family: "Courier New", Courier, monospace;
+                    animation: animate 20s linear infinite;
+                    }
+                @keyframes animate {
+                    to{
+                        background-position-x: -500px;
+                    }
+                }
+                h1{
+                    background-image: url(4.jpg);
+                    background-size: cover;
+                    background-clip: text;
+                    color: transparent;
+                    font-family: copperplate, papyrus, fantasy;
+                    animation: animate 20s linear infinite;
+                    }
+                @keyframes animate {
+                    to{
+                        background-position-x: -500px;
+                    }
+                }
+                .zah{
+                    background-color: rgb(3, 78, 3);
+                    border-radius: 10px;
+                    color: #e5e5e5;
+                    margin-left: 25%;
+                    margin-right: 25%;
+                    animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                100% {background-color: gray;}
+                }
+                .zah:hover{
+                    background-color: rgb(3, 61, 3);
+                }
+                .menu h3{
+                    display: inline block;
+                    color: rgb(136, 84, 7);
+                    margin-top: 2%;
+                    margin-bottom: 2%;
+                    background-image: url(4.jpg);
+                    background-size: cover;
+                    background-clip: text;
+                    color: transparent;
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    animation: animate 20s linear infinite;
+                    }
+                @keyframes animate {
+                    to{
+                        background-position-x: -500px;
+                    }
+                }
+                h3{
+                    font-family: cursive;
+                }
+                h3[target]{
+                    background-color: rgb(3, 78, 3);
+                    color: #e5e5e5;
+                    margin-left: 25%;
+                    margin-right: 25%;
+                    border-radius: 10px;
+                    animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                100% {background-color: gray;}
+                }
+                h4[target=zah]{
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    background-color: rgb(3, 78, 3);
+                    margin-left: 40%;
+                    margin-right: 40%;
+                    border-radius: 10px;
+                    color: #e5e5e5;
+                    animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                80% {background-color: gray;}
+                100%  {background-color: rgb(3, 78, 3);}
+                }
+                .kilasy{
+                    margin-left: 40%;
+                    margin-right: 40%;
+                    border-radius: 10px;
+                    background-color: rgb(3, 78, 3);
+                    text-align: center;
+                    animation-name: example;
+            animation-duration: 100s;
+            animation-delay: 1s;
+            }
+
+            @keyframes example {
+                0%   {background-color: rgb(46, 43, 43);}
+                2%   {background-color: rgb(110, 91, 91);}
+                6%   {background-color: rgb(51, 29, 29);}
+                8%   {background-color: rgb(66, 68, 100);}
+                10%  {background-color: rgb(59, 14, 14);}
+                12%   {background-color: rgb(37, 34, 34);}
+                15%   {background-color: rgb(80, 80, 80);}
+                20%   {background-color: rgb(235, 163, 163);}
+                25%  {background-color: rgb(88, 58, 58);}
+                50%  {background-color: rgb(59, 47, 47);}
+                100% {background-color: gray;}
+                }
+                div .theo[target=Lohateny]{
+                    background-image: url(Su.jpg);
+                    font-weight: bold;
+                    color: white;
+                }
+                div .theo[target=Andininyfototra]{
+                    background-image: url(7.jpg);
+                    font-weight: bold;
+                }
+                div .theo[target=indraymihelatra]{
+                    background-image: url(Je.jpg);
+                    color: white;
+                }
+                div .theo[target=fantatraove]{
+                    background-image: url(1.jpg);
+                    color: white;
+                }
+                div .theo[target=fijeryhafa]{
+                    background-image: url(6.jpg);
+                    color: white;
+                }
+    @media (max-width: 768px) {
+        .kilasy{
+            margin-left: 25%;
+            margin-right: 25%;
+            border-radius: 10px;
+        }
+        h4[target=zah]{
+            margin-left: 25%;
+            margin-right: 25%;
+            border-radius: 10px;
+        }
+        .menu{
+            width: auto;
+        }
+        .lesona1{
+            margin-left: 5%;
+        }
+        .main{
+            position: fixed;
+            width: 20%;
+        }
+        .main a{
+            width: auto;
+            background-color: rgb(184, 181, 181);
+            padding: 2px;
+            font-size: 5px;
+            margin-left: 1px;
+            
+        }
+        .Lesona1{
+            display: inline;
+            padding: 5px;
+        }
+        .span{
+            display: inline;
+            width: auto;
+            padding: 0px;
+            margin: 0;
+
+        }
+        .content{
+            width: auto;
+            margin: 7%;
+            background-color: rgb(184, 181, 181);
+        }
+        h1{
+            font-size: small;
+            background-image: none;
+            color: white;
+        }
+        h3{
+            font-size: large;
+            background-image: none;
+            background-color: none;
+            color: black;
+
+        }
+        .menu h3{
+            background-image: none;
+            background-color: none;
+            color: wheat;
+        }
+        .lesona1{
+            width: 100%;
+            padding: 10px;
+        }
+        h5{
+            background-image: none;
+            color: white;
+            font-size: small;
+        }
+        .acceuil{
+            width: 100%;
+            margin-left: 2%;
+        }
+        p{
+            font-size: small;
+        }
+        body{
+            background-image: url(4.jpg); 
+            
+        }
+        h2{
+            font-size: large;
+        }
+    }
+    @media (min-width: 1024px) {
+        .Lesona1{
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                }
+                .lesona1{
+                    background-color: #e5e5e5;
+                    border-radius: 10px;
+                }
+                span{
+                    background-color: whitesmoke;
+                }
+                .main {
+                float: left;
+                width: 20%;
+                text-align: center;
+                position: fixed;
+                }
+                .main :hover{
+                    transform: scale(1.03);
+                    z-index: 1;
+                }
+                .main a {
+                background-color: grey;
+                padding: 13px;
+                margin-top: px;
+                display: block;
+                width: auto;
+                color: black;
+                font-size: large;
+                font-weight: bold;
+                border-radius: 20px;
+                text-decoration-line: none;
+                
+                }       
+    }
+    @media (max-width: 1023px) {
+        .menu{
+            width: auto;
+            margin-right: 1%;
+        }
+        .lesona1{
+            width: auto;
+            margin-right: 1%;
+        }
+        span{
+            width: auto;
+        }
+        .content{
+            width: auto;
+            margin-right: 1%;
+        }
+        .Lesona1{
+            display: grid;
+            grid-template-columns: auto;
+            padding: 5px;
+            background-color: transparent;
+    }
+    .main a{
+        padding: 10px;
+    }
+    }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="main">
+            <a href="#acceuil"><h5>ACCEUIL</h5></a>
+            <a href="#Lesona1"><h5>LESONA 1</h5></a>
+            <a href="#Lesona2"><h5>LESONA 2</h5></a>
+            <a href="#Lesona3"><h5>LESONA 3</h5></a>
+            <a href="#Lesona4"><h5>LESONA 4</h5></a>
+            <a href="#Lesona5"><h5>LESONA 5</h5></a>
+            <a href="#Lesona6"><h5>LESONA 6</h5></a>
+            <a href="#Lesona7"><h5>LESONA 7</h5></a>
+            <a href="#Lesona8"><h5>LESONA 8</h5></a>
+            <a href="#Lesona9"><h5>LESONA 9</h5></a>
+            <a href="#Lesona10"><h5>LESONA 10</h5></a>
+            <a href="#Lesona11"><h5>LESONA 11</h5></a>
+            <a href="#Lesona12"><h5>LESONA 12</h5></a>
+            <a href="#Lesona13"><h5>LESONA 13</h5></a>
+        </div>
+    </main>
+    <section>
+        <div class="acceuil">
+            <div class="menu">
+                <div class="navbar" id="acceuil">
+                    <h3>FIANGONANA ADVANTISTA <br>MITANDRINA <br> NY ANDRO FAHAFITO</h3>
+                    <span style="margin: 0%; padding: 0%;">
+                        <img src="logo.jpg" alt="">
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+<nav>
+    <div class="">
+            <div class="content" >
+                <div class="zah">                
+                    <h1>Tantara.Marina.Azo itokiana</h1>
+                </div>
+                <h2>VATOFEHIZORO MAMPIRAY</h2>
+                <h3>Lesona natokana ho an'ny :</h3>
+                <div class="kilasy">
+                    <h4 target="zah">ZATOVO</h4>
+                </div>
+                <h3>TELOVOLANA FAHAROA TAONA D</h3>
+                <h4 target="zah">Lohateny:</h4>
+                <h3 target="theo">Tantaran'ireo sisa tavela</h3>
+            </div>
+            <hr>
+    </div>
+    <div class="lesona">
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona1">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 1</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>MAHARIPO                                        NY FITIAVANA</p>
+                    </div>
+                    <div class="theo">
+                        <img src="4.jpg" alt="">
+                    </div>
+                        <div class="theo" target="Andininyfototra">
+                            <h4>Andininy fototra:</h4>
+                            <p>"Fa ankehitriny isika mizaha ao amin'ny fitaratra 
+                            ka tsy mahita marina; fa rahatrizay dia mifanatrika; 
+                            ankehitriny sombitsombiny no fantatro; fa rahatrizay 
+                            dia ho fantatro tsara toy izay nahafantarana ahy."
+                            1 kor. 13:12
+                            </p>
+                        </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>1 kor ; 2 Kor</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 29, 30, 31, 32</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>satria fantany tsara fa amin'izany no ahazoany manohitra ny fahotana, sy ny 
+                        filana ary ny fironana ho amin'ny ratsy, izay mikendry mandrakariva handresy 
+                        ny fanahiny, ary koa mba hahazoany manohitra ny fakam-panahy izay mahatonga 
+                        fikorontanana ao amin'ny fieritreretana. tsy maintsy ho manontolo ny fanoloran-tena
+                        amin'ny tompo. Aoka ny fanahy mivembena rehetra, hianjadian'ny tolona sy ny fisalalasalana
+                        hitolo-batana tanteraka amin'Andriamanitra; amin'izany no hananany firaisana mivantana amin'ny hery any ambony
+                        izay hahazoany mandresy. Hanatona azy ny lanitra, ary hahazo fanohanana sy fampaherezana 
+                        avy amin'ny anjely eo amin'ny fitsapana rehetra mahazo azy izy, st amin'izay rehetra ilany vonjy
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Tsy mitaky ny hamoizantsika indrindra Andriamanitra. izay hahasoa antsika zanany no kendreny 
+                            amin'izay rehetra ataony. Tiako raha izay rehetra mahalala fa manan-javatra atolotra azy izy
+                            , dia izay tsara lavitra noho izay tadiaviny ho an'ny tenany aza. O! Raha mba mahatsapa izany
+                            mantsy izay rehetra tsy mbola nanapa-kevitra hanaraka an'i Jesosy! Manao izay tsy rariny lehibe
+                            indrindra amin'ny fanahiny ny olona ,raha mihevitra na manao zavatra mifanohitra amin'ny lalàn'Andriamanitra.
+                            Tsy misy tena fifaliana mety ho hita ao amin'izay lalana raran'ilay mahalala sady mandahatra 
+                            izay tsara indrindra ho an'ny asan'ny tanany. lalan'ny fahoriana sy fahafatesana ny lalam-pahotana "
+                            VM tt. 261, 262
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Ny fivavahana tia dokadoka, na fatra-pikatsaka fahafinaretana, dia tsy azo ekena ho an'ny kristy."
+                            -VM, t.277
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona2">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 2</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>TSY ASA FEHY ASA FOTSINY</p>
+                    </div>
+                    <div class="theo">
+                        <img src="Je.jpg" alt="tiavina">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Fa ny fitiavam-bola no fototry ny ratsy rehetra, koa ny 
+                            sasany izay fatra-pitady izany dia efa voavily niala tamin'ny
+                            finoana ka nanindrona ny tenany tamin'ny alahelo be."
+                            1 Tim. 6:10 
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>1 Tes. 2:6,9 ; 2 Tes. 3:8-12 ; 2 kor. 11:1 ; </p>
+                    </div> 
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 33, 34</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>Ny olona midonana-poana dia tsy afaka handray ny fitahiana sarobidy avy amin'ny fanantotonsana
+                            tsara ny andraikitra fanao andavanandro. Tsy vitsy fa an'arivony ny olona tsy manana zavatra 
+                            kendrena afa-tsy ny hitsentsitra ny tombotsoa omen'Andriamanitra azy...Aoka tsy hohadinoany fa rehefa 
+                            mampitombo ny talenta natolotra azy izy, dia tsy maintsy mamokatra koa fa tsy ho mpihinana fotsiny.
+                            Tsy hiala ny andraikitra natolotra azy ny olona raha fantany ny anjarany eo amin'ny asan'anriamanitra.  
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Nanana toerana ambony ivelan'ny asa-tanana nataony hahazoan-pivelomana i Paoly talohan'ny naha-mpiantr'i
+                        kristy azy, ka tsy nilainy ny niakina tamin'ny fanaovana lay. Tato aoriana anefa rehefa nampiasa ny fananany 
+                        rehetra ho fampandrosoana ny asan'i kristy izy, dia voatery nanamboatra lay indraindray, mba hahazoany fivelomana.
+                        Tsy maintsy nataony izany, indrindra rehefa niasa teo amin'ny toerana izay tsy nankasitrahana ny fitoriana nataony izy."
+                        VM, tt. 303,304.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Niroboka an-tsitrapo nanao ny asa-tanana fanaony izy (i paoly) rehefa toa nilaina teo amin'ny fiainany izany.
+                        Kanefa kosa, vonona mandrakariva hamela izany izy (...) mba hanararaotany fotoana sendra miserana izay nahzoany 
+                        namonjy fanahy iray ho an'i Jesosy. Ny asa betsaka nataony sy ny hafanam-po ny dia faniniana miharihary an'izay 
+                        kamo sy fatra-pitady tany malemy hanorenam-pangady." -VM, t.310.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona3">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 3</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>NY TIAN'ANDRIAMANITRA HO ANAO</p>
+                    </div>
+                    <div class="theo">
+                        <img src="4.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Ho amin'ny fahafahana no nanafahan'ny 
+                        kristy antsika; ka tomoera tsara; fa mety 
+                        hohazon'ny zioga fanandevonana intsony."
+                        Gal. 5:1 
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Romana <br> Galatiana</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 35, 36</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Niangaviany ireo izay efa nahatsapa teo aloha ny herin'ny Mpanavotra mba hiverina indray eo amin'ny 
+                            fitiavany voalohany. Tamin'ny fonjan-kevitra tsy azo notoherina no nampatsiarovany azy tamin'ny fahafahana
+                            azony tamin'ny alalan'i kristy. Avy tamin'ny naoloran'ny kristy ny tenany, hoy izy,no ahazahon'izy rehetra 
+                            manolon-tena tanteraka eo aminy ny hotafiana amin'ny akanjom- pahamarinany. Nolazainy fa na iza na iza maniry
+                            famonjena dia tsy maintsy manao fanandramana ho an'ny tenany hivelona araka an'Andriamanitra 
+                            "-VM. t.339
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Nasehon'i paoly tamin'izany fa manan-kery hanova ny fon'ny jiosy Andriamanitra toy ny ahazoany manova ny fon'ny 
+                            jentilisa, ka manome an'izay rehetra manantona an'i kristy ny fitahiana nampanantenainy ny israely. Naverin'ny 
+                            apostoply indray ny fananan'i Isaia mob ny israely: Na dia toy ny fasika any amin'ny ranomasina aza ny isan'ny 
+                            zanak'israely, dia izay sisa ihany no hovonjena; fa amin'ny fahantaterahana faingana no hanefan'i Jehovah ny teniny
+                            ambonin'ny tany; ary araka izay nolazain'i Isaia fahiny hoe: 'Raha tsy Jehovah, Tompon'ny maro, no namela taranaka ho
+                            antsika, dia tonga tahaka an'ny Sodoma sy tonga tahaka an'i Gomora.'"
+                        VM t. 332,
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Ankehitriny koa, hotoy ny fanajana an'Andriamanitra, hono, dia ampirisihiny (amporisihan'nilay andrian'ny maizina)
+                            ny kristianina sasany mba handa ny lalàna moraly, ary hampiantra kosa fa azo atao ny mano fanhy iniana handika ny fitsipika
+                            iorenan'izany lalàna izany. Adidin'ny mpanomponan'
+                            Andriamanitra tsirairay aby ny hiady amin-kerimpo sy amin'ny fanampan-kevitra
+                            hentitra amin'ireny mpanimba fanahy ireny, ka hampibaribarytsy amin-tahotra avy alin'ny teny fahamarinana ny fahadisoan-kevitra"
+                            -VM, tt. 338,339.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona4">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 4</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>IZAY NO TANTARAIKO ARY TSY NISY NOVAIKO IZANY</p>
+                    </div>
+                    <div class="theo">
+                        <img src="Su.jpg" alt="">
+                    </div>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Asa 20: 4-23,35</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 37, 38</p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Ary hoy izy taminy; Andriamanitry ny razantsika 
+                        efa nanendry anao hahafantatra ny sitrapony ... 
+                        ary hihaino ny teny alaoky ny vavany ; fa ho
+                        vavolombelony amin'ny olona rehetra ianao ny
+                        amin'izay efa hitanao sy renao... Mitsangana, 
+                        miantsoa ny anarany , ary aoka hatao batisa ianao
+                        ka hosasana ho ho afaka amin'ny fahotanao."
+                        Asa 22:13-16
+                        </p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Raha tahiny nanandranana niady hevitra tmin'ny fahavalony i Paoly mba hanamarinany tena, dia ho 
+                            nandà mafy tsy hihaino azy ireo. Nefa kosa nohon'ny fitantarany ny zavatra voatsapan'ny tenany 
+                            dia nohenona fatratra izy ka toa voatohina sy voababo vetivety ny mpihaino."
+                            VM. t. 356
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Fantatrao refa ireo mpandraraha ambony sy sangany dia dia mahafantatra tsara fa manan-keryeo amin'ny fandraharana
+                            ny herin'ny tantaran'ny fifainantsika?"
+                        </p>
+                        <p>"Ny tantaran'ny apostoply Paoly dia nitondra aina teo amin'ny tantaran'ny fiovam-pony sy ny fahefan'i Jesosy manova 
+                            ny olona iray. Tantara tsara io tantara io. Inona ny karazana izay tantaraintsika amin'y tenantsika sy amin'ny hafa"
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Tsy tokony hianina amin'ny fampisehoana ny fahmarinana maha-te hihaino amin'ny mpihaino azy fotsiny izy(ny mpanompon'i kristy ),
+                             ka hampangina kosa ireo fahamarinana mety handratra ny fony"
+                             -VM, t. 345.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona5">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 5</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>MITOETRA HO MAHATOKY </p>
+                    </div>
+                    <div class="theo">
+                        <img src="4.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Fa paoly nandahan'teny hanala tsiny ny tenany hoe:tsy nanao ratsy aho, na tamin'ny tempoly, na tamin'i kaisara."
+                        Asa 25:8
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Asa 25:1-12</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 39, 40, 41, 42</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Amin'ny fotoana hahamainty ny haizina indrindra no hamirampiratan'ny fahazavan'Andriamanitra.
+                            Rehefa mirodana ny fanantenana rehetra dia hiharihary kosa irei izay manana fahatokiana tsy azo hozongozonina ao 
+                            amin'Andriamanitra. Rehefa indreny fa miabina eny rehetra eny ny fahavalon'ny fahamarinana
+                            mba handringana ny mpanompon'Andriamanitra, ny Tompo kosa hiaro azy ireny, ka hanisy soa azy."
+                            -VM. t. 376.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Fantatr'i Paoly kosa fa tsy manantena ny hahazo rariny mihitsy eo amin'ny vahoaka izy, satria ireo efa nanao heloka bevava 
+                            ka tsy maintsy hianjeran'ny fahatezeran'Andriamanitra. Fantany fa toy izay niantra tamin'ny Elia 
+                            mpaminany, dia eo amin'ny jentilisa no hahavoaro azy kokoa noho ny eo anatrehan'ny jiosy izay nandà ny fahazavan'ny lanitra 
+                            ka nanamafy ny fony. Efa trotrakin'ny tolona maro izy, ja na dia nanana saina mavitrika aza, dia tsy 
+                            nahantanty intsony ny fampihemorana tsy misy farany ny fitsarana sy ny famontorana azy; Koa noho izany dia tapa-kevitra izy fa hihazona ny 
+                            zo maha-vahoaka romanina azy, ka hangatala ny hotsarain'ny kaisara."
+                            -VM, t. 374.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Rehefa indreny fa miambina eny rehetra eny ny fahavalon'ny fahamarinana mba hansringana ny mpanompon'Andriamanitra, ny Tompo
+                            kosa hiro azy ireny, ka hanisy soa azy. Ho 'Alo-batolampy lehibe amin'ny tany mahana' ho azo ny Tompo"
+                            -VM, t. 376.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+    
+     
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona6">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 6</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>EO AMIN4NY TOERAN'NY HAFA</p>
+                    </div>
+                    <div class="theo">
+                        <img src="6.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"koa na dia manana fahasahiana bz ao amin'ny kristy handidy anao amin'izay mendrika aza aho , nefa noho ny fitiavana izaho
+                            Paoly, izay effa anti-panahy sady mpifatotra an'i kristy Jesosy koa ankehitriny, dia miangavy aminao."
+                        Filem 8:9  
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Filemona</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 43</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Aanisan'ireo olona nanolotra ny fony ho an'ny Tompo noho ny asa nataon'ny Paoly taminy, ny andevo jentilisa
+                            iray nifatotra, natao we Onesimosy izay nandositra ny tokantranon'i Filemona, izay kristianina tany kolosia. 
+                            Nisy fahadisoana nataony tamin'ny Tompony, ka lasa izy niery ny Roma. Noho hatsran-panhin'i Paoly dia niezaka 
+                            izy hanamaivana ny fahorian'io mpandositra mampahonenea io, ka nampamirampiratany tao amin'ny hamizin'ny sainy 
+                            ny fahazavan'ny filazantsara. Nihaino ny teny fiainana i Onesimosy, ary niaiky ny fahotany ka niova ho kristianina"
+                            -VM. t. 396.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Araka ny voalazan'ny rakibolana Webster, ny fanamaritana ny atao hoe fiantrana dia: alahelo nohon'ny fijaliana 
+                            na ny olana mahazo ny olona hafa arahina fikasana lalina ny hitonsra fanampiana azy ireo"
+                             I Paoly nonanoratra ny bokin'ny kolosianina sy ny koritianina. Ao amin'ny 2 kor. 1:3 dia mampiasa izany voambolana
+                            izany izy rehefa milaza an'Andriamanitra ho Rain'ny famindram-po. Azontsika adika ny tian'ny Paoly hambara manao hoe
+                            feno ny fahatsapana hiantra olona isika rehefa mahita olona iray mijaly, ary maniry fatratra fa isika ny hitondra 
+                            fanatsarana eo amin'ny toerana misy izany olona izany amin'ny akakan'ny fanampiana azontsika ataoo . tsy fihetsika 
+                            fisehosehoana fotsiny fiantrana. Ny fiantrana dia tokony ho fihetsika vokatry ny fo, aby any any anatin'ny vatana lalina any.  
+                            
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Toy izany koa ny mpanota izay namadika ny tompony tamin'ny nanompony azy nandritra ny taona maro, kanefa ho tokony nataony izany
+                            -tsy misy na  inona na inona azony hatao hanorenany ny trosany. Fa Jesosy kosa no milatsaka ho mpnekanelana ny mpanota sy Andriamanitra
+                            , ka miteny hoe: izao no handoa ny trosany; izaho no hanao izany; omeo famindram-po izy, fa izaho no hivesatra ny helony"
+                            -VM, t. 398.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona7">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 7</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>TATITRA TSARA </p>
+                    </div>
+                    <div class="theo">
+                        <img src="fy.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Mazotoa hankaty amiko faingana hianao."
+                        2 Tim. 4:9
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>fILIPIANA</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 44, 45</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Iza akory no nanompo  fa tamin'ny fisamborana voalohany natoany Paoly, dia hahasintona ny sain'ireo 
+                            mpankarena sy olo-malaza tao amin'ny tananan'ny Roma ity. Amin'ireny olona oreny mantsy ny fahotana 
+                            dia miseho amin'ny endrika manintona fatratra, ka mora foana ny ahlavovany amin'izany. Fa amin'ireo voan'ny 
+                            tsondri-hazolena kosa, eny amin'ireo andevo mahantra aza dia maro no mahita fahasambarana eo amin'ny fihanoana 
+                            ny tenin'ny Paoly. Tao amn'ny finoana an'nt kristy nahitany fanantenana sy fiadanampo izay nampionona azy tamin'ny
+                            anjara ratsiny . Ka na dia nihandohha teo amin'ny olona ambanimbany aza ny azan'ny paoly, dia nisy fiantraikany
+                            hatrany amin'ny lapan'ny amperora ny vokatrin'ny fitoriana ny filazantsra nataony."
+                            VM, t. 401.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>Raha raisina atao fampitahana ny ranomandry miandrona (iceberg), dia mitovy amin'ny ampahany kely amin'ny rano 
+                            miandrona hitan'ny mason'ny rehetra avy eo ambonin'ny rano ny saintsika afaka mieritreritra. Ny subconcient na 
+                            ny saina lalina kosa no asehon'ny ampahany lehibe sy midadasik'ilay ranomandry miandrona izay milevina ao ambanin'ny
+                            rano lalina indrindra ataontsika dia mitoetra eo amin'ny ampahany lalina indrindra amin'io ranomandry maindrona io
+                            ary sarotra dia sarotra ny mampihanjahanja azy. 
+                        </p> 
+                        <p>Raha mandinika ny fiainan'ny kristy isika azy mameno ny saintsika amin'ny tantara sy ireo fitsipika mifehy hita
+                            ao amin'ny boky masin'Andriamanitra, amin'izay fotoana izay isika dia hampiditra sary manan-kery ao amin'ny
+                            saintsika mieritreritra. hamolavola ny fisainantsika ireny sary ireny, ary hanosika antsika hanao sy hilaza
+                            izay tokony hatao rehefa tonga zanak'ilay Mpanjaka isika. Iray amin'ireo fijoroana vavolombelona lehibe indrindra
+                            ny aton'ny zanak'Andriamanitra izay maneho an'ny kristy.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                    <h4>fijery hafa</h4>
+                        <p>
+                            "Hatramin'ny taranak taloha rehetra sy any amin'ny tany rehetra, dia ny fitsipikin'ny tenin'Andriaminitra no tena 
+                            fototra marina hanorenana ny toetra. Ny manao izay asain'Anriamanitra atao no fitsipi-pitondrantena tokony arahina 
+                            , izany ihany no tsy mety diso"
+                            -VM, t. 414.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona8">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 8</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>ANISANY FA TSY ANY IVELANY</p>
+                    </div>
+                    <div class="theo">
+                        <img src="1.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Mazotoa hankaty amiko faingana hianao."
+                        2 Tim. 4:9
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>2 Timoty </p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 46, 47</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>Andriamanitra no namboly tao ampon'ny olona ny fitadiavan fitiavana sy fangorahana. Raha niddy mafy tao 
+                            Getsemane kristy dia nagetaheta ny fiaraharaha miory tamin'ny mpianany Izy. Toy izay koa i Paoly, na dia 
+                            na dia toa tsy mampanino azy firy aza ny fankahalana sy fampahoriana natao taminy,dia niriany fatratra ihany koa 
+                            ny hisian'nt namana haneho fitiavana taminy tao amin'ny fonja maizina nitoerany. Ny famangiana matetika nataon'ny
+                            Onesiforosy, izay maneho ny toetra matoky nananany, nok nitondra fifaliana fampaherezana ho an'ilay mpifatotra 
+                            nanirery sady nafoy, kanefa nandany ny androny iray manontolo hanompoana ny hafa.
+                            -VM, t. 429.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Nahatonga ny toe-pasalaman'i PAOLY ho simba ny fizahn-toetra sy ny ahiahy nihatra taminy. Tsapany fa nihena ny heriny
+                             nohon'ny fahanterany; ary tsapany fa efa mby ei almin'ny fotoana farany azony iasana izy; satria tsinjony fa efeza fohy 
+                             ny fotoana azony niasana, dia voa maika nirehitra ny fahazotoany miasa. Toa tsy azo notohaina mihitsy fahazotoany 
+                             . Hentitra ny fikasany, vetivety ny nanatontosany azy, nahery ny finoany, raha nande nitety ny fiangonana tany amin'ny tany 
+                             saamihafa izy, Ka niezaka nampatanjaka ny finoan'ny mpino hahavitn'ireny aza mamokatra ho an'ny Tompo."
+                             -VM, t. 425.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Tsy azon'ny olona ny asan'ny mpitindra andraikitra maro, tsy ankasitraka ny asa ataony mandram-padavon'ny
+                            fahafatesana azy. Rehefa misy hafa mandray ny asa nampetrany, ka mifanehitra amin'ny zava-tsarotra dia
+                            mety ho azony ny fomba ny finoany sy y herim-pony. Amin'izay matetika no tsy hitany maso intsony ireo hadisoana
+                            izay nahamailaka azy ny nanintsiny azy. Mampianatra azy firaisam-po aminy ny fanandramna."
+                            -TMF, t. 332.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona9">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 9</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>IRERY KANEFA MISY MPIARO</p>
+                    </div>
+                    <div class="theo">
+                        <img src="fy.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Hatrizao dia tehirizana ho ahy
+                        ny satroboninahitra ny fahamarinana, izay homen'ny Tompo Mpitsara marina ho ahy amin'izay andro
+                        izay ; ary tsy ho ahy ihany, fa ho an'izay rehetra tiany fisehoany koa."
+                        2 Tim. 4:8
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>lIOKA 21:12,2; 2 Timoty</p>                    
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 48, 49</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Nomena fahefana hanana mpisolovava ny voapanga mba hiaro azy eo amin'ny fitsarana arakin'ny fomban'ny Grika 
+                            sy ny Romanina. Raha nahay niaro io mpisolovava io, ka naha nandaha-teny, sady vonona hanao fitarainana an-
+                            dranomaso koa ho an'ilay voampanga, dia mazana maomby ny fiarovana nataony ; ary na dia misy fanamelomana tsy 
+                            maintsy nihatra taminy aza, niezaka izy mba hanalefaka izany. Nefa kosa refa notsaraina teo anatrehan'i Néron I
+                             Paoly, dia tsy nisy sahy nijoro hiaro azy ... Tsy nisy tamin'ireo kristianina tany Roma na dia iray aza no mba 
+                             niara-nijoro taminy tamin'io ora fanamelohana io."
+                             VM, P. 431.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Mbola azon'ny Paoly indray ny nanandrana ny fanevan'ny hazo fijaliana teo anatrehan'ireto vahoaka liana sady talanjona 
+                            . Nibanjina ireo vahoaka teo i Paoly, ka nandinika ireo jiosy sy Grika sy Romanina nifangaro tamin'ny firenen-
+                            tsamihafa, ka nanam-paniriana fatratra tao ampony hamonjy azy ireo izy. Hadinony ny zava-misy atrehiny, sy ny loza 
+                            nananin-doza azy, mbamin'ny anjara mantsiravina miandry azy. Tsy nahita afa-tsy i Jesosy irery, ilay Mpanelanelana
+                            ambony izay miady ho an'ny mpanota eo anatrehan'Andriamanitra izy, ka nasehony tamin'ny teny hentitra sy feno hery ny fahamarinana."
+                            -VM, t. 433.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Rehefa niteny fahendrenan'Andriamanitra dia hadalana ny mampipoitra fanontaniana maneho fisalasalana, na manorina hevitra diso"
+                            -VM, t. 444. 
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona10">
+                <span>
+                    <div class="theo" target="Lohateny">
+                        <h2>Lesona 10</h2>
+                    </div>
+                    <div class="theo">
+                        <h4>Lohateny:</h4>
+                        <p>NY HERIN'NY FITIAVANA </p>
+                    </div>
+                    <div class="theo">
+                        <img src="7.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Hendrey lanaoa ahoana ny fitiavana nasehon'ny Ray 
+                        ho antsika dia ny niantsony antsika hoe zanak'Andriamanitra 
+                        sady zany tokoa isika!... Ry malala, ankahitriny aza dia
+                        zanak'Andriamanitra isika, nefa tsy mbola naseho izay ho toetsika rahatrizay 
+                        , Fantatsika fa raha hiseho izy, dia ho tahaka Azy isika, fa ho hitantsika izy,
+                        dia izay tena endriny tokoa."
+                        1 Jao 3:1,2
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>1 Jao 1:5-10; 4:7-16; 2 Jao 1:7-11 </p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 53, 54, 55</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Ohatra marina momba ny fanmasinana ny fiainan'i Jaona apostoly, Nandritra ireo taona maro nananany firaisana 
+                            akaiky tamin'i kristy, dia nandray anatra fampitandremana matetika avy taminy izy, izay nekeny mandrakariva 
+                            Arakarakin'ny nisehoan'ny toetran'ny mpamonjy teo aminy, ka nanrertry tena noho izany izy. Voasintona hankeo amin'ny
+                            mpamonjy isan'andro isan'andro ny fony. Ka nahatonga azy hanadino ny tenany nohon'ny fitiavany an'ny Tompony."
+                            -VM, t. 493.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Izany fitavany an'ny kristy fatratra izany (i Jaona ) hankeo aminy (anilan'i Jesosy) akaiky dia akaiky. Samy 
+                            tian'ny mpamonjy izy roa abin'ny folo lahy, fa i Jaona kosa no vonon-kandray ny fitiavana natolotra azy. Izy 
+                            no zandriny indrindra, Ka nosokafany hidiran'i Jesosy nyfony nifamatotra tamin'ny finoany ny fahatanorana. Noho 
+                            izanyno nananany fiombonana akaiky tamin'ny Mpamonjy; ka tamin'ny alalany no nanomezan'ny mpamonjy ho an'izao 
+                            tontolo izao ny fampianranra ara-panahy ambony indrindra."
+                            -VM, t. 480.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Mety hisy fahfadisoana miseho eo amin'ny toetra, kanefa kosa rehefa tena tonga mpianatr'i kristy ilay olona, 
+                            dia ny fahasoavan'Andriamanitra no manavao sy manamasina azy."
+                            -VM, t. 494
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona11">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 11</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>ILAY FANAMBARANA</p>
+                    </div>
+                    <div class="theo">
+                        <img src="fy.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Sambatra izay mamaky sy mihaino ny tenin'ity faminaniana ity 
+                        ka mitandrina izay voasoratra ato anatiny; fa atomotra ny andro."
+                        Apok. 1:3
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Apok 1:1-11</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 56</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>Romotry ny hatezerana tokoa ireo filoha jiosy raha nahita an'i Jaona apostolynijoro ho vavolombelon'ny kristy 
+                            tsy azo nohozongozonina. Vaku barara ireo fa tsy misy na inona na inona azony nanoherana raha mbola re mikarantsana 
+                            an-tsofin'ny olona ihany ny fanambaran'i Jaona. Koa dia nihevitra izy fa mba hanadinoana ny fahagagana sy ny fampianaran'
+                            ny kristy dia tsy maintsy ampanginana ny feon'ity olombelona tsy manan-tahtre ity. 
+                        </p>
+                        <p>
+                            "Ka dia nobaikony tany Roma i Jaona ho tsaraina ny ami'ny finoany. Novan'ny Romanina amin'ny endriny ratsy ny fampianaran'I
+                            Jaona tao amin'io tanàna io. Nisy vavolombelona mandaiga niampanga azy ho mpampianatra finoana diso hampikomy vahoaka. Nantenain'
+                            ny fahavalo fa avy amin'ireny lainga ireny no hahazoana manameloka ho faty ilay mapnompon'Andriamanitra"
+                            -VM, t.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                        <p>"Fantatrao ve fa mbola mandraka ankehitriny ny nosy Patmo, ilay toerana nandraisan'i apostoly Jaona ny fahitana voalaza ao amin'ny
+                            bokon'ny Apokalipsy? Any amin'ny ranomasina Egée no misy ny nosy patmo ary eo amin'ny 3000 eo ny isan'ny mponina eo aminy. Ankehitriny
+                             kosa izy toeranfa fizahan-tany ho an'irao olona mitady varavarana misokatra lavitr'ireo toerana mikotaba. Tamin'ny andron'ny Jaona aefa ny 
+                             nosy patmo dia toerana iray fanaovana sesitany ireo gadra izay miasa manangona vato amin'ny toerana famakiam-bato tranainy eo amin'ny nosy 
+                             Asa mahafola-damosiny tokoa izany ka natao hampietry ireo olon-dratsy lozabe indrindra."
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Vao mainka mibaribary avy amin'ny fitsapana ny fahoriana iaretany (iaretan'ireo voafidin'Andriamanitra) ny voninahitrin'ny toetran'
+                            Anriamanitra ao aminy."
+                            -VM, t. 510. 
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona12">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 12</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>MIJORO HO MAHATOKY HO MANDRAKIZAY </p>
+                    </div>
+                    <div class="theo">
+                        <img src="fy.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Sambatra izay mamaky sy mihaino ny tenin'ity faminaniana ity 
+                        ka mitandrina izay voasoratra ato anatiny; fa atomotra ny andro."
+                        Apok. 1:3
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>Apokalipsy</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 57</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"izay mihevitra fa tsy mety ho fantany ny hevitrin'ny tandindoa sasany ao amin'ny Apokalipsy, dia nilaza fa tsy
+                            misy soa azo amin'ny fandinihany io boky io mba hahafantarana ny fahamarinana raketiny. Ilay nananbara ireny zava-miafina 
+                            ireny tamin'i Jaona no hanome koa santatra sahady ny amin'ny zavtrin'ny lanitra izay miezaka mafy tokoa hahatratra azy. Izay
+                             manana fo vonona ny handray no hahazo fanampiana hahafantatra ny fampianarany, azy homena azy ny fitahiana mihaino ary mitandrina 
+                            izay voasoratra ato amin'ity boky faminaniana ity."
+                            -VM, t. 518.
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                       <h4>fantatrao ve?:</h4>
+                       <p>"Noheverin'ny fahavalon'ny fiangonana fa rehefa nandefa an'i Jaona ho sesintany izy, hangina tanteraka ny feon'io mahatokin'Andriamanitra 
+                        io. Kanjo tao Patmosy no nandraisany ny hafatra izay nanan-kery hampantanjaka ny fiangonana hatramin'ny faran'izao tontolo izao.
+                         Na dia tsy afa-tsiny amin'ny asa mahatsiravina aza ireo nandefa an'i Jaona ho sesintany, dia fitaovana teo ampelantanan'Andriamanitra 
+                         kosa izy hahantanteraka ny fikasan'ny lanitra. Ary ny tolona nataon'izy ireo mba handevonana ny fahazavana dia vao mainka manome endrika 
+                         mahatalanjona ho an'ny fahamarinana."
+                         -VM, t. 515, np.
+                       </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Raha ampitain amin'ireo olona antapitrisany maro eto an-tany ny olon'Andriamanitra, dia hoantokony kely fijery azy, Nefa kosa raha 
+                            maharitra ao amin'ny fahamarinana izy, araka ny ampisehoana izany ao amin'ny Tenin'Andriamanitra, dia ho fialofana ho azu Andriamanitra."
+                            -VM, t. 522.
+                        </p>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="lesona1">
+            <div class="Lesona1" id="Lesona13">
+                <span>
+                    <div class="theo">
+                        <h2>Lesona 13</h2>
+                    </div>
+                    <div class="theo" target="Lohateny">
+                        <h4>Lohateny:</h4>
+                        <p>TAHAKA NY FAHAZAVANA</p>
+                    </div>
+                    <div class="theo">
+                        <img src="fy.jpg" alt="">
+                    </div>
+                    <div class="theo" target="Andininyfototra">
+                        <h4>Andininy fototra:</h4>
+                        <p>"Koa dia tsy mba vahiny sy mpivahiny intsony ianareo,
+                        fa tompon-tany, mpirzay fanjakan amin'ny olona masina sady
+                        ankohonan'Andriamanitra natsangana teo ambonin'ny fanorenan'ny apostoly 
+                        sy ny mpaminany, ary kristy Jesosy no fehizoro indrindra... "
+                        Efes. 2:19-22
+                        </p>
+                    </div>
+                </span>
+                <span>
+                    <div class="theo">
+                        <h4>Tantara fototra:</h4>
+                        <p>1 kor ; 2 Kor</p>
+                    </div>
+                    <div class="theo">
+                        <h4>fanampim-panazavana</h4>
+                        <p>VM toko 58</p>
+                    </div>
+                    <div class="theo" target="indraymihelatra">
+                        <h4>indray mihelatra</h4>
+                        <p>"Notoloran'i kristy asa masina ny fiangonana. Tokony ho fantsona hampita amin'izao tontolo izao ny harem-pahasoavan'Andriamanitra 
+                            ny mambra tsirairay avy. Irin'i Kristy fatratra ny hanana mpanompo haneho ny toetrany sy ny fitiavany, satria ilain'izao tontolo izao 
+                            loatra ny hahita ny fitiavan'ny Mpamonjy hiseho eo aminy. Miandry fatratra ny lanitra manontolo mba hahita lehilahy sy vehivavy azon'
+                            Andriamanitra ampiasaina haneho ny heriny."
+                            -VM, t. 532.
+                        </p>
+                    </div>
+                    <div class="theo" target="fijeryhafa">
+                        <h4>fijery hafa</h4>
+                        <p>"Irin'ny kristy fatratra ny hanana mpanompo haneho ny toetrany sy ny fitiavany".
+                            -VM, t. 532.
+                        </p>
+                    </div>
+
+                </span>
+                <span>
+                    <div class="theo" target="fantatraove">
+                        <h4>fantatrao ve?:</h4>
+                         <p>"Ny fingonana dia tsy trano fotsiny. Tsy fanompoam-pivavahana koa izany. Ny fiangonana dia fototra biriky. Ny fiangonana 
+                            dia hery nanankinana ny antso hitondra hazavana eo amin'ny tontolo iray maizina. Raha tsotra izany, ny fiangonana dia izaho sy ianao 
+                            Rhefa manompo, mitia, manome, mampahery, manampy ny hafa sy mitondra hazavana isika - dia atao hoe fiangonana isika! Midika izany fa 
+                            isika no any evanjelisitra hananan'i Jesosy ho an'ny fiangonany."
+                        </p>
+                        <p>
+                            "Taranak'ireo olona tamin'ireo taonjato vitsivitsy voalohany ny vinan'ny Jesosy mikasika ny fiangonana. Talanjona ireo mpijery noho ny 
+                            fahasoavana lalina nasehon'ny kristianina tamin'ny olona rehetra - ny marary, ny mahantra, ireo nailiky ny fiaraha-monina. Araka izany 
+                            dia tsy nanana anarana iantsona azy io vondrona fototry ny mpino io. Nantsoina fotsiny hoe ecclesia izy ireo - izay misika hoe "trano" 
+                            na "fanompoam-pivavahana" na "tilikambo". Fa midika hoe "fivoriana", satria izany ny fiangonana - fivorian'ny olona tsotra manolo-tena 
+                            hitondra ny fahazavan'ny Jesosy eny amin'izay toerana rehtra alehany."
+                        </p>
+                    </div>
+                    
+                </span>
+            </div>
+        </div>
+    </div>
+</nav>
+</body>
+</html>
